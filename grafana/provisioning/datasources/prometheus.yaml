@@ -1,0 +1,10 @@
+apiVersion: 1
+datasources:
+  - name: Prometheus
+    uid: prometheus
+    type: prometheus
+    access: proxy
+    # Central Prometheus that the in-cluster prometheus-agent remote-writes to.
+    url: http://prometheus:9090
+    isDefault: true
+    editable: true
